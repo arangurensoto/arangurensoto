@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hola, soy Javier Aranguren Soto 👋
+### Senior Full Stack Engineer & DevOps Architect
 
-<!--
-**arangurensoto/arangurensoto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero de Software Senior y Arquitecto de Infraestructura con **+25 años de evolución técnica**. Diseño, escalo y opero sistemas *end-to-end*: desde interfaces modernas y microservicios de alto rendimiento hasta arquitectura Cloud, plataformas bare-metal, automatización CI/CD y despliegue de modelos de IA e infraestructura eficiente (*Green IT*).
 
-Here are some ideas to get you started:
+🌐 **CV & Portafolio:** [arangurensoto.com](https://arangurensoto.com/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Stack Principal
+
+- **Frontend & Backend:** Angular, Vue.js, TypeScript, Node.js, Ruby on Rails, PHP (Symfony)
+- **Cloud, DevOps & Infra:** AWS, Google Cloud (GCP), Docker, Kubernetes, Proxmox, Nginx, Cloudflare
+- **CI/CD & Automatización:** Jenkins, GitLab CI, GitHub Actions, infraestructura como código
+- **Datos & IA:** PostgreSQL, MySQL, bases NoSQL, despliegue de LLMs locales e inferencia Multi-GPU
+
+---
+
+### 🚀 Enfoque Actual
+- Arquitectura Full Stack y escalabilidad empresarial en entornos de alta demanda.
+- Orquestación híbrida (Cloud + servidores propios) y optimización energética de infraestructura (*Green IT*).
+- Integración de agentes autónomos, flujos RAG y modelos de IA autohospedados en producción.
