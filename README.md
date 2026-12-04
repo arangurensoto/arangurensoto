@@ -1,5 +1,6 @@
 # Hola, soy Javier Aranguren Soto 👋
 ### Senior Full Stack Engineer & DevOps Architect
+badges técnicos (Angular, Node.js, AWS, Docker, Kubernetes, Proxmox)
 
 Ingeniero de Software Senior y Arquitecto de Infraestructura con **+25 años de evolución técnica**. Diseño, escalo y opero sistemas *end-to-end*: desde interfaces modernas y microservicios de alto rendimiento hasta arquitectura Cloud, plataformas bare-metal, automatización CI/CD y despliegue de modelos de IA e infraestructura eficiente (*Green IT*).
 
